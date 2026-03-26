@@ -1,0 +1,16 @@
+## AI Dataset Engine
+
+```V1: This is the first version of AI DATASET ENGINE. This a full Julia project [also my First Julia Project] and soon we will be adding a interface as well as better code.```
+
+
+# What Is This??
+
+This is a dataset generator that uses hugging face hf token to create dataset examples in a .jsonl format. It is coded with Julia and Python. Its my first Julia project so pls don't judge.
+
+Rest is simple. You give a topic/subtopic, generate a hf key from hugging face. put a correct model and run. in 2-3 runs it will give 30-50 sets. change the tokens as per your wish.
+
+It is also a very simple project, so i you are looking forward to learning Julia, this could be a reference.
+
+NOTE: This project's hf key should be saved in the .env.local as for me setx or $env wasn't working in the terminal.
+
+just in case: hf is hugging face
